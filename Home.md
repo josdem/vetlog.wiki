@@ -2,4 +2,4 @@
 
 ## Functionality
 
-* [US1 Pet registration]
+* [US1 Pet registration](US1)
