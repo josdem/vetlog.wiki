@@ -3,3 +3,4 @@
 ## Functionality
 
 * [US1 Pet registration](US1)
+* [US2 Breed catalog](US2)
